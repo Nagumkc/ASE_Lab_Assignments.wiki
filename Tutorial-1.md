@@ -34,7 +34,7 @@ Analytics Graph Screenshots
 [Lab1_Graph3](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab1/Documentation/Graph3.PNG)
 
 ***
-Question : Create Wiki
+Question : Create Wiki page
 
 ***
 This page is proof that I created Wiki Page.
