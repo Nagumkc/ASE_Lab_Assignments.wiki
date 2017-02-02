@@ -42,3 +42,36 @@ Question 3- Register: Should have a form to take basic information from the user
 ***
 Register Page:
 ![Register](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab2/Documentation/Register.png)
+
+Register Page:Missing few details
+![reg_v1](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab2/Documentation/Register_V1.png)
+
+Register Page:Password Mismatch
+![Reg_v2](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab2/Documentation/Register_V2.png)
+
+Register page: Successfully registerd
+![Reg_suc](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab2/Documentation/Registration_sucess.png)
+
+***
+Question 4- Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places. Location should autocomplete feature for input
+
+***
+Home Page:
+![Home](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab2/Documentation/home.png)
+
+Home Page:Directions & weather
+![maps](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab2/Documentation/Directions%26Maps.png)
+
+Home Page: Auto place feature
+![Autoplace](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab2/Documentation/Auto_place.png)
+
+***
+Question 5-Code Quality: Check the quality of your code using JavaScript Code Quality Tool JSLint 
+
+***
+
+JS Lint1:
+![jslint](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab2/Documentation/JS%20lint.png)
+
+JS Lint2:
+![jslint](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab2/Documentation/JS%20lint2.png)
