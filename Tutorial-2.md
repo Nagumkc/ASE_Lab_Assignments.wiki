@@ -60,7 +60,7 @@ Home Page:
 ![Home](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab2/Documentation/home.png)
 
 Home Page:Directions & weather
-![maps](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab2/Documentation/Directions%26Maps.png)
+![Dir &wea](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab2/Documentation/Directions%26%20Weather.png)
 
 Home Page: Auto place feature
 ![Autoplace](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab2/Documentation/Auto_place.png)
