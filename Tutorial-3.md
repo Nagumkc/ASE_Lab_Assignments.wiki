@@ -7,7 +7,7 @@ Lab 3
 Advance software Engineering
 
 ***
-Question 1: 1.	OAuth Login & Registration
+Question 1: 	OAuth Login & Registration
 Create Login to your application using Social login by using any of the OAuth 2.0 Service from Social Networking Service Providers like (Facebook, Google, LinkedIn, Yahoo, Twitter, Instagram, etc.)
 
 ***
@@ -49,16 +49,20 @@ _Requesting for permission from user to login from Google account._
 ![fb_allow](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%203/Documentation/facebook_auth.png)
 
 ***
-**Question2:**2.Client Side Mash Up
+**Question2:** Client Side Mash Up
 Create a Mashup application using at least Two Web Services (refer to the web services from the following link). One of them should be from the list of knowledge services.
 
 ***
 
 **Answer:** 
 1. User will enter keyword to search something like google search
+
 2. It is call google knowledge graph API, if it is in database it will display basic information of this otherwise it will find closet keyword which matches with that search keyword and display that basic information
+
 3. User can proceed to translate this detailed description using language translate from yandex API
+
 4. User even can do text to speech of detailed description using ResponsiveVoice Text To Speech API
+
 5. User still can proceed to determine the sentiment of that particular description using Alchemy API.
 
 **Mash Up:** _Home page:_
@@ -102,7 +106,7 @@ Create a Mashup application using at least Two Web Services (refer to the web se
 ***
 
 **Language Transalte API**:_wireframe_
-https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%203/Documentation/wire_3.PNG
+![wire3](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%203/Documentation/wire_3.PNG)
 
 ***
 
