@@ -41,11 +41,11 @@ _Requesting for permission from user to login from Google account._
 ***
 
 _Requesting to enter facebook account details_
-![fb_login](_Requesting to enter google account details_)
+![fb_login](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%203/Documentation/facebook_login.png)
 
 ***
 
-_Requesting for permission from user to login from Google account._
+_Requesting for permission from user to login from facebook account._
 ![fb_allow](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%203/Documentation/facebook_auth.png)
 
 ***
