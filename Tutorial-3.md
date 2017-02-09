@@ -55,9 +55,10 @@ Create a Mashup application using at least Two Web Services (refer to the web se
 ***
 
 **Answer:** 
+
 1. User will enter keyword to search something like google search
 
-2. It is call google knowledge graph API, if it is in database it will display basic information of this otherwise it will find closet keyword which matches with that search keyword and display that basic information
+2. Then it is call google knowledge graph API, if it is in database it will display basic information of this otherwise it will find closet keyword which matches with that search keyword and display that basic information
 
 3. User can proceed to translate this detailed description using language translate from yandex API
 
