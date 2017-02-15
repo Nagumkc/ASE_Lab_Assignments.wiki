@@ -132,7 +132,7 @@ Registration Validation: User entered wrong password for dupucliate entries
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%204/Documentation/build.PNG)
 
 ***
-**Run app**
+**Launching app**
 
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%204/Documentation/run.PNG)
 
