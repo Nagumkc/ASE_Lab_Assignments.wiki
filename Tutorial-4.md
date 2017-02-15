@@ -126,6 +126,7 @@ Registration Submit: After submit the details I have used shared preference of a
 
 ***
 **Home page **
+
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%204/Documentation/watch.PNG)
 
 ***
