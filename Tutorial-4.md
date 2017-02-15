@@ -29,7 +29,7 @@ Advance software Engineering
 
 **Android splash screen before the application opens**
 
-https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%204/Documentation/Capture1.PNG
+![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%204/Documentation/Capture1.PNG)
 
 ***
 
