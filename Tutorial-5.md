@@ -42,11 +42,12 @@ Advance software Engineering
 **b.	Image should be populated by using Camera or Gallery.**
 
 ***
-**When you click on Take photo It will redirect to take photo and choose from Gallery. Depends upon user choice you will particular. After captured the photo or selected from gallery it will display on Image view .**
+**When you click on Take photo It will redirect to camera or Gallery. Depends upon user choice you will see particular screen. After captured the photo or selected from gallery it will display on Image view .**
 
 ***
 
 **Camera screen**
+
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%205/Documentation/Camera.jpeg)
 
 ***
@@ -55,6 +56,7 @@ Advance software Engineering
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%205/Documentation/Photo_display.jpeg)
 ***
 **Gallery view**
+
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%205/Documentation/Gallery_view.jpeg)
 
 ***
@@ -63,14 +65,14 @@ Advance software Engineering
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%205/Documentation/Gallery_image.jpeg)
 
 ***
-**Registration Submit: After submit the details I have used shared preference of android storage to store image path and entry details.Then I have reused that stored image path in Maps display page to show marker ICON as image.**  
+**Registration Submit: I have used shared preference of android storage to store image path and entry details.Then I have reused that stored image path in Maps display page to show marker ICON as image.**  
 
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%205/Documentation/shared.PNG)
 
 **c.	Address should be populated using Location Manager.**
 
 ***
-**It will track the current location by taking latitude and longitude of user place. Based on this lat and lang , I am getting address Geocoder and displaying in address view.**
+**It will track the current location by taking latitude and longitude of user place. Based on this lat and lang , I am getting address from Geocoder and displaying in address view.**
 
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%205/Documentation/Address.jpeg)
 
@@ -84,7 +86,8 @@ Advance software Engineering
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%205/Documentation/Current_loc_Z1.jpeg)
 
 ***
-**You can zoom In if u want to see exact location **
+**You can zoom In if u want to see exact location like below**
+
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%205/Documentation/Zoom%20in.jpeg)
 
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%205/Documentation/Zoom%20in1.jpeg)
