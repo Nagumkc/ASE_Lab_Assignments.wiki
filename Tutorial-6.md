@@ -21,7 +21,7 @@ Advance software Engineering
 
 ***
 
-** Home : It has app logo with three buttons(audio, video viewer and game) with material icons to redirect respective page**
+**Home : It has app logo with three buttons(audio, video viewer and game) with material icons to redirect respective page**
 
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%206/Documentation/home.jpeg)
 
