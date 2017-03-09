@@ -78,7 +78,7 @@ Advance software Engineering
 
 ***
 
-**The above steps I have did in in mobile ,find below all screenshots**
+**The above steps I have did it in mobile ,find below all screenshots**
 
 ***
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%207/Documentation/mobile1.jpeg)
@@ -141,38 +141,35 @@ Advance software Engineering
 
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%207/Documentation/karma%20config.PNG)
 
+***
+
 ** 3 unit test cases**
 
 **1.Test Case:Successful User Authentication**
 
-````````**DEscription:**The user should login with correct username and password.````````
+`**DEscription:**The user should login with correct username and password.`
 
-````````**Expected Outcome:**Successful Login````````
+`**Expected Outcome:**Successful Login`
 
-````````**Result:**Pass````````
+`**Result:**Pass`
+
+***
 
 **2.Test Case:Registration by new user**
 
-````````**DEscription:**The user should register with a new username and password. Then, user should be able to login````````
-                ````````with that credentials.   ````````
+`**DEscription:**The user should register with a new username and password. Then, user should be able to login with that credentials.`
 
-````````**Expected Outcome:**Successful Registration````````
+`**Expected Outcome:**Successful Registration`
 
-````````**Result:**Pass````````
+`**Result:**Pass`
+
+***
 
 **Test Case:Confirm Password**
 
-`````````**Description:**Confirm password should match earlier entered password in registration page. Then only user is `````````
-                `````````allowed to proceed.    `````````
+`**Description:**Confirm password should match earlier entered password in registration page. Then only user is allowed to proceed.  `
 
-`````````**Expected Outcome:**Successful Registration`````````
+`**Expected Outcome:**Successful Registration`
 
-`````````**Result:**Pass`````````
+`**Result:**Pass`
 
-***
-
-***
-
-***
-
-***
