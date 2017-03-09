@@ -97,8 +97,6 @@ Advance software Engineering
 
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%207/Documentation/mobile8.jpeg)
 
-![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%207/Documentation/mobile8.jpeg)
-
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%207/Documentation/mobile9.jpeg)
 
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%207/Documentation/mobile10.jpeg)
