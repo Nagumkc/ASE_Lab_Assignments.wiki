@@ -8,13 +8,15 @@ Advance software Engineering
 
 ***
 
-**>Extend your application created in Lab tutorial 7 with the following: **
+**>Extend your application created in Lab tutorial 7 with the following:**
 
 ***
 
-Please find github link for Lab 7 wiki
+**Please find github link for Lab 7 wiki**
 
 https://github.com/Nagumkc/ASE_Lab_Assignments/wiki/Tutorial-7
+
+***
 
 **>Use at least one cordova plugin related to your project** 
 
