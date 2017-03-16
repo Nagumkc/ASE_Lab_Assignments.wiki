@@ -30,7 +30,7 @@ https://github.com/Nagumkc/ASE_Lab_Assignments/wiki/Tutorial-7
 
 ***
 
-**Gallery view **
+**Gallery view**
 
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%208/Documentation/Gallery.jpeg)
 
