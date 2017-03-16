@@ -60,6 +60,13 @@ https://github.com/Nagumkc/ASE_Lab_Assignments/wiki/Tutorial-7
 
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%208/Documentation/yslow.png)
 
+***
+
+**Register page:**
+
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%208/Documentation/yslow1.png)
+
+***
+**Home page**
 
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%208/Documentation/yslow2.png)
