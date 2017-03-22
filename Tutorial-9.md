@@ -35,7 +35,10 @@ Advance software Engineering
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%209/Documentation/home.png)
 ***
 
-**After user search it will show Image that is getting from Microsoft Image search and we are getting calories and weight of the user search food item**
+**After user search it will show Image that is getting from Microsoft Image search and we are getting calories and weight from edaman nutrition API**
 
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%209/Documentation/search.png)
 
+![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%209/Documentation/image%20search.PNG)
+
+![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%209/Documentation/edaman%20nutrition.PNG)
