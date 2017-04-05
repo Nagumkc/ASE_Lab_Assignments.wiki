@@ -2,7 +2,7 @@ Name: Nageswara Rao Nandigam
 
 Class ID- 61
 
-Lab 9
+Lab 10
 
 Advance software Engineering
 
@@ -12,7 +12,7 @@ Advance software Engineering
 ***
 **Answer:**
 
-** Registration Page where user can enter his/her first name, last name, email-ID, Password.**
+**Registration Page where user can enter his/her first name, last name, email-ID, Password.**
 
 ***
 **Registration Page**
@@ -75,7 +75,7 @@ Advance software Engineering
 ***
 **Link:**
 
-![](http://sample-env.gksq6ydtvi.us-west-2.elasticbeanstalk.com/signin.html)
+http://sample-env.gksq6ydtvi.us-west-2.elasticbeanstalk.com/signin.html
 
 **AWS Result:Node.js**
 
