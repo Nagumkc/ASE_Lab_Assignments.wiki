@@ -55,11 +55,11 @@ Advance software Engineering
 
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%2010/Documentation/home.png)
 ***
-**User can update the details **
+**User can update the details**
 
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%2010/Documentation/update.png)
 ***
-**Now, user will be able to see that entry updated from MongoDB. **
+**Now, user will be able to see that entry updated from MongoDB.**
 
 ***
 ![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%2010/Documentation/view.png)
