@@ -47,27 +47,38 @@ Advance software Engineering
 ***
 **Login_validation: It will make validation against mongodb documents**
 
+![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%2010/Documentation/log_val.png)
 ***
 **Now, if user clicks on Login, User will be navigated to the CRUD Page.**
-
 ***
 **User can see his details which are getting from mongodb**
 
+![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%2010/Documentation/home.png)
 ***
 **User can update the details **
 
+![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%2010/Documentation/update.png)
 ***
-Now, user will be able to see that entry updated from MongoDB. 
+**Now, user will be able to see that entry updated from MongoDB. **
 
+***
+![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%2010/Documentation/view.png)
 
+![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%2010/Documentation/update_mongo.PNG)
 ***
 **Question 2: Deploy your application on to Amazon instance and share the URL.**
 
 ***
 **AWS Result: Tomcat**
 
+![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%2010/Documentation/tomcat.png)
 ***
+**Link:**
+
+![](http://sample-env.gksq6ydtvi.us-west-2.elasticbeanstalk.com/signin.html)
 
 **AWS Result:Node.js**
-***
 
+![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%2010/Documentation/nodejs.png)
+***
+It is failed due to incompatibility version of AWS provided Node.JS version vs project built node.js version
