@@ -17,28 +17,33 @@ Advance software Engineering
 ***
 **Registration Page**
 
+![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%2010/Documentation/reg.png)
 ***
 **Filled Registration page where user has given his/her details.**
 
 ***
 **Filled Details**
 
+![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%2010/Documentation/reg_entry.png)
 ***
 **The details entered by user is reflected in MongoDB.**
 
 ***
 **Entry in MongoDB**
 
+![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%2010/Documentation/mongo.PNG)
 ***
 **Similarly, if user enters different details many times, MongoDB will appear like this:**
 
 ***
 **MongoDB with details**
 
+![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%2010/Documentation/mul_entry.PNG)
 
 ***
 **Login page:**
 
+![](https://github.com/Nagumkc/ASE_Lab_Assignments/blob/master/Lab%2010/Documentation/login.png)
 ***
 **Login_validation: It will make validation against mongodb documents**
 
